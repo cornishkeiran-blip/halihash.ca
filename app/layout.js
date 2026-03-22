@@ -18,7 +18,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={syne.variable}>
       <body style={{ fontFamily: 'var(--font-syne), sans-serif' }}>
         <Nav />
-        {children}
+        <main>{children}</main>
         <Footer />
       </body>
     </html>

@@ -1,5 +1,5 @@
 import ProductCard from '@/components/ProductCard';
-import FadeIn from '@/components/FadeIn';
+import CatalogueHeader from '@/components/CatalogueHeader';
 
 const products = [
   { id: '1', tall: true },
@@ -16,14 +16,10 @@ const products = [
 export default function Catalogue() {
   return (
     <main className="catalogue">
-      <div className="catalogue-header">
-        <h1>Catalogue</h1>
-      </div>
+      <CatalogueHeader />
       <div className="catalogue-grid">
-        {products.map((p) => (
-          <FadeIn key={p.id}>
-            <ProductCard id={p.id} tall={p.tall} />
-          </FadeIn>
+        {products.map((p, i) => (
+          <ProductCard key={p.id} id={p.id} tall={p.tall} index={i} />
         ))}
       </div>
     </main>

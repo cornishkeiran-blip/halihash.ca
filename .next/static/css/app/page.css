@@ -1,0 +1,277 @@
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./components/GoldenCanvas.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.GoldenCanvas_canvas__9D_a_ {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./components/Hero.module.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+.Hero_hero__bqvNd {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.Hero_gradientTop__LQv17 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 30%;
+  background: linear-gradient(to bottom, var(--bg), transparent);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.Hero_gradientBottom__JmeEX {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40%;
+  background: linear-gradient(to top, var(--bg), transparent);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.Hero_content__WDVga {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0 2rem;
+}
+
+.Hero_tagline__PGzTC {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.Hero_title__h4PJ2 {
+  font-size: clamp(3.5rem, 12vw, 9rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 0.95;
+  color: var(--text);
+  overflow: hidden;
+}
+
+.Hero_title__h4PJ2 span:nth-child(5) {
+  /* The space between HALI and HASH */
+  width: 0.3em;
+}
+
+.Hero_subtitle__WCdI_ {
+  font-size: clamp(0.85rem, 1.5vw, 1.1rem);
+  color: var(--muted);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.Hero_line__fO3s8 {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  transform-origin: center;
+}
+
+.Hero_cta__1n4WS {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text);
+  padding: 1.1rem 3rem;
+  border: 1px solid rgba(212, 165, 52, 0.4);
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.4s ease, color 0.4s ease;
+}
+
+.Hero_cta__1n4WS::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(212, 165, 52, 0.15), rgba(123, 47, 190, 0.1));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.Hero_cta__1n4WS:hover {
+  border-color: var(--gold);
+  color: #fff;
+}
+
+.Hero_cta__1n4WS:hover::before {
+  opacity: 1;
+}
+
+.Hero_scrollIndicator__b4LPn {
+  position: absolute;
+  bottom: 3rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 32px;
+  border: 1px solid rgba(212, 165, 52, 0.3);
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 6px;
+}
+
+.Hero_scrollDot__Bq1Mi {
+  width: 3px;
+  height: 6px;
+  background: var(--gold);
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .Hero_cta__1n4WS {
+    padding: 0.9rem 2rem;
+    font-size: 0.7rem;
+  }
+
+  .Hero_scrollIndicator__b4LPn {
+    bottom: 2rem;
+  }
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./components/ScrollShowcase.module.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************/
+.ScrollShowcase_section__8Fo1_ {
+  position: relative;
+  padding: 8rem 2.5rem 10rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ScrollShowcase_ambientGlow__B5oG3 {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 600px;
+  height: 600px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, rgba(123, 47, 190, 0.03) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ScrollShowcase_features__EW0Db {
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+  position: relative;
+  z-index: 1;
+}
+
+.ScrollShowcase_feature__E24RN {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.ScrollShowcase_featureLabel__fMVyc {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.ScrollShowcase_featureTitle__y7XZF {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.ScrollShowcase_featureDesc__v7_WG {
+  font-size: 1rem;
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.ScrollShowcase_featureLine__0l635 {
+  width: 40px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--border), transparent);
+  margin: 2.5rem auto 0;
+}
+
+.ScrollShowcase_ctaWrap__wfuvL {
+  text-align: center;
+  margin-top: 8rem;
+  position: relative;
+  z-index: 1;
+}
+
+.ScrollShowcase_cta__RvsTW {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text);
+  padding: 1.1rem 3rem;
+  border: 1px solid var(--primary);
+  background: transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+.ScrollShowcase_cta__RvsTW:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .ScrollShowcase_section__8Fo1_ {
+    padding: 5rem 1.5rem 6rem;
+  }
+
+  .ScrollShowcase_features__EW0Db {
+    gap: 4rem;
+  }
+
+  .ScrollShowcase_ctaWrap__wfuvL {
+    margin-top: 5rem;
+  }
+
+  .ScrollShowcase_cta__RvsTW {
+    padding: 0.9rem 2rem;
+    font-size: 0.7rem;
+  }
+}
+
