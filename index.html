@@ -36,13 +36,16 @@
   </div>
 
   <!-- ======================================================
-       MAIN — PLACEHOLDER (joint animation will go here)
+       MAIN — JOINT ROLLING SCROLL ANIMATION
        ====================================================== -->
-  <main style="display: flex; align-items: center; justify-content: center; padding-top: 5rem;">
-    <p style="font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);">
-      — Coming Soon —
-    </p>
+  <main class="hero" id="hero">
+    <div class="joint-scene" id="jointScene">
+      <!-- SVG joint animation rendered here by js/joint.js -->
+    </div>
   </main>
+  <section class="cta-section" id="cta">
+    <a href="catalogue.html" class="cta-btn">View Catalogue</a>
+  </section>
 
   <!-- ======================================================
        FOOTER
@@ -59,5 +62,6 @@
        SCRIPTS
        ====================================================== -->
   <script src="js/nav.js"></script>
+  <script src="js/joint.js"></script>
 </body>
 </html>
