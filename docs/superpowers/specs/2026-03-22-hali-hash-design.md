@@ -2,14 +2,20 @@
 
 ## Overview
 
-Hali Hash is a cannabis product showcase website. It displays products the way an art gallery displays work — like Architects Alliance showcases buildings and Suneeva showcases commercial directors. No e-commerce, no cart. Products are displayed with prices and descriptions in a curated, visual format.
+Hali Hash specializes in pressed hash rosin. The website is a product showcase — displaying products the way an art gallery displays work. Like Architects Alliance showcases buildings and Suneeva showcases commercial directors, Hali Hash showcases premium pressed rosin. No e-commerce, no cart. Products shown with prices and descriptions in a curated, visual format.
 
 ## Pages
 
 ### 1. Home
 
-- **Hero:** Full viewport scroll-triggered animation of a joint rolling itself. As the user scrolls down, the joint assembles step by step — paper appears, weed fills in, it wraps, twists shut, and a flame lights it at the end.
-- **CTA:** After the animation completes, a single "View Catalogue" button. Nothing else — no intro text, no featured products. The animation is the entire home page experience.
+- **Hero:** Full viewport scroll-triggered animation of a rosin press in action. As the user scrolls down:
+  1. A rosin press appears (the two heated plates)
+  2. The plates squeeze together, pressing hash
+  3. Golden rosin oozes out from between the plates
+  4. The rosin collects into one big golden drop
+  5. The drop falls and lands into a concentrate jar (the small glass containers with lids used in dispensaries)
+- **CTA:** After the animation completes, a single "View Catalogue" button. Nothing else — the animation is the entire home page experience.
+- **Animation built with GSAP + ScrollTrigger** for smooth, professional scroll-linked animation.
 
 ### 2. Catalogue
 
@@ -57,6 +63,7 @@ Hali Hash is a cannabis product showcase website. It displays products the way a
 | Primary    | `#7b2fbe` | Em-dash, primary accents, buttons  |
 | Accent     | `#b388ff` | Labels, metadata, hover states     |
 | Green      | `#2d8a4e` | Secondary accent, category tags    |
+| Gold       | `#d4a534` | Rosin color, golden accents        |
 | Text       | `#e0ddd5` | Primary body and heading text      |
 | Muted      | `#888`    | Secondary/nav text                 |
 | Border     | `#222`    | Card borders, dividers             |
@@ -64,27 +71,27 @@ Hali Hash is a cannabis product showcase website. It displays products the way a
 ## Typography
 
 - **Sans-serif/modern** throughout the entire site.
-- Clean, sharp, no serifs. Specific font to be chosen during implementation (something distinctive, not generic Inter/Roboto).
+- Clean, sharp, no serifs. Font: Syne (already chosen) or similar distinctive sans-serif. NOT Inter/Roboto/Arial.
 
 ## Animations
 
-### Joint Rolling (Hero — Home Page)
+### Rosin Press (Hero — Home Page)
 
-Scroll-triggered animation that plays as the user scrolls down:
+Scroll-triggered animation built with **GSAP + ScrollTrigger**:
 
-1. **Paper appears** — a rolling paper slides/fades into view
-2. **Weed fills in** — cannabis fills the paper
-3. **Rolling** — the paper wraps around the weed
-4. **Twist** — the end twists shut
-5. **Flame** — a flame appears and lights it
+1. **Press appears** — a rosin press (two metallic heated plates) fades/slides into view
+2. **Plates squeeze** — the top plate presses down onto hash material between the plates
+3. **Rosin oozes** — golden rosin seeps out from the sides of the plates
+4. **Big drop forms** — the rosin collects and forms into one large golden drop hanging from the press
+5. **Drop falls into jar** — the drop releases and falls into a concentrate jar below (small glass jar with lid, the standard dispensary container)
 
-This is the centerpiece animation of the entire site. It should be smooth, detailed, and feel satisfying to scroll through. Implemented with CSS/JS scroll-linked animations or canvas.
+This is the centerpiece animation of the entire site. Should be smooth, satisfying, and feel premium. The golden rosin color (#d4a534 and variations) contrasts beautifully against the dark purple background.
 
 ### General Page Transitions
 
 - **Simple fade-in** for all other content as it enters the viewport.
 - No slide-up, no stagger, no clip reveals.
-- The joint animation is the showpiece; everything else stays minimal.
+- The rosin press animation is the showpiece; everything else stays minimal.
 
 ## Content Strategy
 
@@ -95,8 +102,9 @@ This is the centerpiece animation of the entire site. It should be smooth, detai
 
 ## Technical
 
-- Static HTML/CSS/JS site.
+- **Next.js** application.
+- **GSAP + ScrollTrigger** for the rosin press scroll animation.
 - Located at `C:\Users\natef\cannabis-site\`.
-- Multi-page (separate HTML files for each page).
-- No frameworks, no build tools. Pure HTML/CSS/JS.
 - Responsive — works on mobile and desktop.
+- CSS Modules or global CSS for styling.
+- No UI component libraries — custom styled.
