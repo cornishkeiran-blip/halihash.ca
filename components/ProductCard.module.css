@@ -3,14 +3,14 @@
   flex-direction: column;
   border: 1px solid var(--border);
   background: var(--bg-card);
-  transition: border-color 0.4s ease, transform 0.4s ease;
+  transition: border-color 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
   overflow: hidden;
   height: 100%;
 }
 
 .card:hover {
-  border-color: var(--primary);
-  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  transform: translateY(-6px);
 }
 
 .tall {
@@ -20,11 +20,7 @@
 .image {
   position: relative;
   flex: 1;
-  min-height: 240px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(145deg, var(--bg-card) 0%, #12091c 100%);
+  min-height: 260px;
   overflow: hidden;
 }
 
@@ -32,12 +28,13 @@
   min-height: 100%;
 }
 
-.placeholder {
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-  opacity: 0.5;
+.img {
+  object-fit: cover;
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover .img {
+  transform: scale(1.08);
 }
 
 .overlay {
@@ -46,10 +43,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(10, 10, 15, 0.7);
-  backdrop-filter: blur(4px);
+  background: rgba(10, 10, 15, 0.65);
+  backdrop-filter: blur(6px);
   opacity: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.5s ease;
 }
 
 .card:hover .overlay {
@@ -57,13 +54,18 @@
 }
 
 .viewLabel {
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--gold);
-  border: 1px solid rgba(212, 165, 52, 0.4);
-  padding: 0.6rem 1.5rem;
+  color: var(--green-light);
+  border: 1px solid rgba(45, 138, 78, 0.4);
+  padding: 0.6rem 1.8rem;
+  transition: border-color 0.3s ease;
+}
+
+.card:hover .viewLabel {
+  border-color: var(--green-light);
 }
 
 .info {
@@ -72,23 +74,24 @@
 }
 
 .tag {
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
+  font-size: 0.55rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--green);
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.5rem;
   display: block;
 }
 
 .name {
   font-size: 1rem;
-  font-weight: 600;
-  margin-bottom: 0.35rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  letter-spacing: -0.01em;
 }
 
 .price {
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--accent);
   font-weight: 600;
 }

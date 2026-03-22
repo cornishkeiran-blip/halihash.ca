@@ -8,28 +8,28 @@
   align-items: center;
   justify-content: space-between;
   padding: 1.5rem 3rem;
-  transition: background var(--transition), border-color var(--transition), backdrop-filter var(--transition);
+  transition: background 0.4s ease, border-color 0.4s ease, backdrop-filter 0.4s ease;
   border-bottom: 1px solid transparent;
 }
 
 .scrolled {
-  background: rgba(10, 10, 15, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(10, 10, 15, 0.88);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
   border-bottom-color: var(--border);
 }
 
 .logo {
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--text);
-  transition: opacity var(--transition);
+  transition: opacity 0.3s ease;
 }
 
 .logo:hover {
-  opacity: 0.75;
+  opacity: 0.7;
 }
 
 .logo span {
@@ -44,25 +44,25 @@
 }
 
 .nav ul li a {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
   position: relative;
   padding-bottom: 2px;
-  transition: color var(--transition);
+  transition: color 0.3s ease;
 }
 
 .nav ul li a::after {
   content: '';
   position: absolute;
-  bottom: -2px;
+  bottom: -3px;
   left: 0;
   width: 0;
   height: 1px;
-  background: var(--primary);
-  transition: width var(--transition);
+  background: var(--green);
+  transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .nav ul li a:hover {
@@ -75,12 +75,12 @@
 
 .menuBtn {
   display: none;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
-  transition: color var(--transition);
+  transition: color 0.3s ease;
 }
 
 .menuBtn:hover {
@@ -97,11 +97,11 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 2rem;
+  gap: 2.5rem;
   opacity: 0;
   pointer-events: none;
   transform: translateY(-8px);
-  transition: opacity var(--transition), transform var(--transition);
+  transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .mobileMenu.open {
@@ -116,23 +116,23 @@
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--text);
-  transition: color var(--transition);
+  transition: color 0.3s ease;
 }
 
 .mobileMenu a:hover {
-  color: var(--accent);
+  color: var(--green-light);
 }
 
 .mobileClose {
   position: absolute;
   top: 1.5rem;
   right: 3rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
-  transition: color var(--transition);
+  transition: color 0.3s ease;
 }
 
 .mobileClose:hover {

@@ -1,21 +1,24 @@
 /* ============================================================
    HALI HASH — GLOBAL STYLES
-   Deep Purple Reign palette
+   Purple & Green cannabis theme
    ============================================================ */
 
 :root {
   --bg: #0a0a0f;
-  --bg-card: #1a1225;
+  --bg-card: #110d18;
+  --bg-card-hover: #1a1225;
   --primary: #7b2fbe;
+  --primary-light: #9b4fe0;
   --accent: #b388ff;
   --green: #2d8a4e;
+  --green-light: #3aad62;
   --gold: #d4a534;
-  --gold-light: #e8c560;
   --text: #e0ddd5;
-  --muted: #888;
-  --border: #222;
+  --muted: #706c78;
+  --border: rgba(123, 47, 190, 0.12);
+  --border-hover: rgba(123, 47, 190, 0.35);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --transition: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition: 0.35s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 /* ============================================================
@@ -42,13 +45,9 @@ body {
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
 }
 
 main {
-  flex: 1 0 auto;
   min-height: 100vh;
 }
 
@@ -85,56 +84,27 @@ ul, ol {
 }
 
 /* ============================================================
-   CTA BUTTON
-   ============================================================ */
-.cta-section {
-  min-height: 100vh;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.cta-btn {
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--text);
-  padding: 1rem 2.75rem;
-  border: 1px solid var(--primary);
-  background: transparent;
-  transition: background var(--transition), color var(--transition);
-  display: inline-block;
-}
-
-.cta-btn:hover {
-  background: var(--primary);
-  color: #fff;
-}
-
-/* ============================================================
    PRODUCT DETAIL
    ============================================================ */
 .product-detail {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 6rem 2.5rem 4rem;
+  padding: 8rem 2.5rem 4rem;
 }
 
 .back-link {
   display: inline-block;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-bottom: 2.5rem;
+  margin-bottom: 3rem;
   transition: color var(--transition);
 }
 
 .back-link:hover {
-  color: var(--accent);
+  color: var(--green-light);
 }
 
 .product-layout {
@@ -144,36 +114,36 @@ ul, ol {
   align-items: start;
 }
 
-.product-image {
+.product-image-wrap {
   aspect-ratio: 4/5;
-  background: var(--bg-card);
+  position: relative;
+  overflow: hidden;
   border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--muted);
-  font-size: 0.85rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  background: var(--bg-card);
+}
+
+.product-image-wrap img {
+  object-fit: cover;
 }
 
 .product-info h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
   margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
 }
 
 .product-price {
   font-size: 1.2rem;
-  color: var(--accent);
-  font-weight: 600;
+  color: var(--green-light);
+  font-weight: 700;
   margin-bottom: 2rem;
 }
 
 .product-desc {
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--muted);
-  line-height: 1.8;
+  line-height: 1.9;
   max-width: 480px;
 }
 
@@ -183,19 +153,19 @@ ul, ol {
 .contact {
   max-width: 600px;
   margin: 0 auto;
-  padding: 6rem 2.5rem 4rem;
+  padding: 8rem 2.5rem 4rem;
 }
 
 .contact h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
-  margin-bottom: 2.5rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  margin-bottom: 3rem;
 }
 
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1.75rem;
 }
 
 .form-group {
@@ -205,9 +175,9 @@ ul, ol {
 }
 
 .form-group label {
-  font-size: 0.7rem;
+  font-size: 0.65rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
 }
@@ -218,16 +188,17 @@ ul, ol {
   background: var(--bg-card);
   border: 1px solid var(--border);
   color: var(--text);
-  padding: 0.85rem 1rem;
+  padding: 1rem 1.1rem;
   font-family: inherit;
   font-size: 0.95rem;
   outline: none;
-  transition: border-color var(--transition);
+  transition: border-color var(--transition), box-shadow var(--transition);
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--primary);
+  box-shadow: 0 0 20px rgba(123, 47, 190, 0.08);
 }
 
 .form-group textarea {
@@ -236,21 +207,22 @@ ul, ol {
 
 .submit-btn {
   align-self: flex-start;
-  font-size: 0.8rem;
-  font-weight: 600;
+  font-size: 0.75rem;
+  font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--text);
-  padding: 1rem 2.75rem;
-  border: 1px solid var(--primary);
+  padding: 1.1rem 3rem;
+  border: 1px solid var(--green);
   background: transparent;
   cursor: pointer;
   font-family: inherit;
-  transition: background var(--transition), color var(--transition);
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
 }
 
 .submit-btn:hover {
-  background: var(--primary);
+  background: var(--green);
+  border-color: var(--green);
   color: #fff;
 }
 
@@ -260,35 +232,24 @@ ul, ol {
 .catalogue {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 6rem 2.5rem 4rem;
+  padding: 8rem 2.5rem 6rem;
 }
 
 .catalogue-header {
-  margin-bottom: 3rem;
+  margin-bottom: 4rem;
 }
 
 .catalogue-header h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }
 
 .catalogue-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  grid-auto-rows: minmax(280px, auto);
-}
-
-/* ============================================================
-   FADE IN
-   ============================================================ */
-.fade-in {
-  opacity: 0;
-  transition: opacity 0.6s ease;
-}
-
-.fade-in.visible {
-  opacity: 1;
+  gap: 1.25rem;
+  grid-auto-rows: minmax(320px, auto);
 }
 
 /* ============================================================
@@ -303,6 +264,7 @@ ul, ol {
 @media (max-width: 768px) {
   .catalogue-grid {
     grid-template-columns: 1fr;
+    grid-auto-rows: minmax(280px, auto);
   }
 
   .product-layout {
@@ -311,20 +273,14 @@ ul, ol {
   }
 
   .product-detail {
-    padding: 5rem 1.5rem 3rem;
+    padding: 6rem 1.5rem 3rem;
   }
 
   .contact {
-    padding: 5rem 1.5rem 3rem;
+    padding: 6rem 1.5rem 3rem;
   }
 
   .catalogue {
-    padding: 5rem 1.5rem 3rem;
-  }
-
-  .cta-btn,
-  .submit-btn {
-    padding: 0.85rem 2rem;
-    font-size: 0.75rem;
+    padding: 6rem 1.5rem 3rem;
   }
 }
