@@ -1,0 +1,59 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  transition: border-color var(--transition);
+}
+
+.card:hover {
+  border-color: var(--primary);
+}
+
+.tall {
+  grid-row: span 2;
+}
+
+.image {
+  flex: 1;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-card);
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.tall .image {
+  min-height: 100%;
+}
+
+.info {
+  padding: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.tag {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.info h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.price {
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 600;
+}
