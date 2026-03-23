@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
+import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import GoldenCanvas from './GoldenCanvas';
 import MagneticButton from './MagneticButton';
@@ -39,16 +40,31 @@ export default function Hero() {
   const titleY = useTransform(scrollYProgress, [0, 1], [0, -200]);
   const opacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
   const scale = useTransform(scrollYProgress, [0, 0.5], [1, 0.9]);
+  const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '20%']);
 
   const title = 'HALI HASH';
 
   return (
     <section className={styles.hero} ref={containerRef}>
+      {/* Background image with parallax */}
+      <motion.div className={styles.bgWrap} style={{ y: bgY }}>
+        <Image
+          src="/hero-bg.png"
+          alt="Cannabis grow room"
+          fill
+          priority
+          className={styles.bgImage}
+        />
+      </motion.div>
+
+      {/* Dark overlays for readability */}
+      <div className={styles.bgOverlay} />
+
+      {/* Interactive particles on top */}
       <GoldenCanvas />
 
       <div className={styles.gradientTop} />
       <div className={styles.gradientBottom} />
-      <div className={styles.gradientVignette} />
 
       <motion.div className={styles.content} style={{ opacity, scale }}>
         <motion.div
