@@ -12,30 +12,23 @@
   gap: 2.5rem;
 }
 
-.line {
-  width: 1px;
-  height: 60px;
-  background: linear-gradient(180deg, transparent, var(--primary), transparent);
-}
-
 .cta {
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: 0.72rem;
+  font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--text);
-  padding: 1.2rem 3.5rem;
-  border: 1px solid var(--green);
+  color: #fff;
+  padding: 1.15rem 3.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
   background: transparent;
   cursor: pointer;
   text-decoration: none;
-  transition: background 0.4s ease, color 0.4s ease, box-shadow 0.4s ease;
+  transition: border-color 0.4s ease, background 0.4s ease;
 }
 
 .cta:hover {
-  background: var(--green);
-  color: #fff;
-  box-shadow: 0 0 40px rgba(45, 138, 78, 0.15);
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
 }
 
 @media (max-width: 768px) {
@@ -45,10 +38,6 @@
 
   .cta {
     padding: 1rem 2.2rem;
-    font-size: 0.68rem;
-  }
-
-  .line {
-    height: 40px;
+    font-size: 0.65rem;
   }
 }

@@ -67,13 +67,6 @@ export default function Hero() {
       <div className={styles.gradientBottom} />
 
       <motion.div className={styles.content} style={{ opacity, scale }}>
-        <motion.div
-          className={styles.line}
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 1.4, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-        />
-
         <motion.h1 className={styles.title} style={{ y: titleY }}>
           {title.split('').map((char, i) => (
             <motion.span
@@ -91,13 +84,6 @@ export default function Hero() {
             </motion.span>
           ))}
         </motion.h1>
-
-        <motion.div
-          className={styles.line}
-          initial={{ scaleX: 0 }}
-          animate={{ scaleX: 1 }}
-          transition={{ duration: 1.4, delay: 1.2, ease: [0.16, 1, 0.3, 1] }}
-        />
 
         <motion.p
           className={styles.subtitle}
@@ -120,18 +106,6 @@ export default function Hero() {
           </MagneticButton>
         </motion.div>
 
-        <motion.div
-          className={styles.scrollIndicator}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 2.8, duration: 1.2 }}
-        >
-          <motion.div
-            className={styles.scrollDot}
-            animate={{ y: [0, 8, 0] }}
-            transition={{ repeat: Infinity, duration: 2, ease: 'easeInOut' }}
-          />
-        </motion.div>
       </motion.div>
     </section>
   );

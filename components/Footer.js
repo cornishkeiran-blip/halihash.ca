@@ -5,8 +5,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <span className={styles.brand}>Hali Hash &mdash; 2026 &copy;</span>
       <div className={styles.links}>
-        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.instagram.com/kc.puffco" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
     </footer>
   );

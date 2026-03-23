@@ -1,0 +1,81 @@
+.section {
+  position: relative;
+  padding: 15vh 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8vh;
+  overflow: hidden;
+}
+
+.lineWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 20vh;
+}
+
+.text {
+  font-size: clamp(2.5rem, 8vw, 7rem);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  position: relative;
+  text-shadow:
+    0 0 60px rgba(123, 47, 190, 0.4),
+    0 0 120px rgba(45, 138, 78, 0.2);
+}
+
+/* Smoke clouds */
+.smoke {
+  position: absolute;
+  top: 50%;
+  width: 60%;
+  height: 300%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  z-index: 3;
+  pointer-events: none;
+  filter: blur(80px);
+}
+
+.smokeLeft {
+  right: 40%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(123, 47, 190, 0.5) 0%,
+    rgba(123, 47, 190, 0.2) 40%,
+    transparent 70%
+  );
+}
+
+.smokeRight {
+  left: 40%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(45, 138, 78, 0.5) 0%,
+    rgba(45, 138, 78, 0.2) 40%,
+    transparent 70%
+  );
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 10vh 0;
+    gap: 6vh;
+  }
+
+  .text {
+    padding: 0 1rem;
+  }
+
+  .smoke {
+    filter: blur(50px);
+  }
+}

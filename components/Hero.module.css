@@ -62,7 +62,7 @@
 }
 
 .title {
-  font-size: clamp(3.5rem, 13vw, 10rem);
+  font-size: clamp(2.5rem, 8vw, 6rem);
   font-weight: 800;
   letter-spacing: 0.03em;
   line-height: 0.9;
@@ -71,74 +71,39 @@
 }
 
 .subtitle {
-  font-size: clamp(0.7rem, 1.2vw, 0.85rem);
-  color: var(--green-light);
+  font-size: clamp(0.8rem, 1.4vw, 1rem);
+  color: #fff;
   letter-spacing: 0.35em;
   text-transform: uppercase;
-  font-weight: 600;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.5);
-}
-
-.line {
-  width: 80px;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--primary-light), transparent);
-  transform-origin: center;
+  font-weight: 800;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
 }
 
 .cta {
   margin-top: 0.5rem;
   font-size: 0.72rem;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
   color: #fff;
   padding: 1.15rem 3.5rem;
-  border: 1px solid rgba(123, 47, 190, 0.5);
-  background: rgba(10, 10, 15, 0.3);
-  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
   cursor: pointer;
   text-decoration: none;
   position: relative;
   overflow: hidden;
-  transition: border-color 0.4s ease, background 0.4s ease, box-shadow 0.4s ease;
+  transition: border-color 0.4s ease, background 0.4s ease;
 }
 
 .cta:hover {
-  border-color: var(--primary);
-  background: rgba(123, 47, 190, 0.2);
-  box-shadow: 0 0 40px rgba(123, 47, 190, 0.2);
-}
-
-.scrollIndicator {
-  position: absolute;
-  bottom: 3rem;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 18px;
-  height: 30px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 9px;
-  display: flex;
-  align-items: flex-start;
-  justify-content: center;
-  padding-top: 5px;
-}
-
-.scrollDot {
-  width: 2.5px;
-  height: 5px;
-  background: var(--primary-light);
-  border-radius: 2px;
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
 }
 
 @media (max-width: 768px) {
   .cta {
     padding: 1rem 2.2rem;
     font-size: 0.65rem;
-  }
-
-  .scrollIndicator {
-    bottom: 2rem;
   }
 }

@@ -58,7 +58,7 @@
   font-weight: 700;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--green-light);
+  color: #fff;
   border: 1px solid rgba(45, 138, 78, 0.4);
   padding: 0.6rem 1.8rem;
   transition: border-color 0.3s ease;
@@ -78,7 +78,7 @@
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--green);
+  color: #fff;
   margin-bottom: 0.5rem;
   display: block;
 }
@@ -92,6 +92,6 @@
 
 .price {
   font-size: 0.85rem;
-  color: var(--accent);
+  color: #fff;
   font-weight: 600;
 }

@@ -1,27 +1,19 @@
 import ProductCard from '@/components/ProductCard';
 import CatalogueHeader from '@/components/CatalogueHeader';
+import CatalogueSection from '@/components/CatalogueSection';
 
-const products = [
-  { id: '1', tall: true },
-  { id: '2', tall: false },
-  { id: '3', tall: false },
-  { id: '4', tall: false },
-  { id: '5', tall: true },
-  { id: '6', tall: false },
-  { id: '7', tall: false },
-  { id: '8', tall: false },
-  { id: '9', tall: false },
-];
+// Add real products here when ready — each needs { id, tall } at minimum
+const flower = [];
+const concentrates = [];
+const accessories = [];
 
 export default function Catalogue() {
   return (
     <main className="catalogue">
       <CatalogueHeader />
-      <div className="catalogue-grid">
-        {products.map((p, i) => (
-          <ProductCard key={p.id} id={p.id} tall={p.tall} index={i} />
-        ))}
-      </div>
+      <CatalogueSection title="Flower" products={flower} />
+      <CatalogueSection title="Concentrates" products={concentrates} />
+      <CatalogueSection title="Accessories" products={accessories} />
     </main>
   );
 }

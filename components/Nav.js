@@ -18,7 +18,7 @@ export default function Nav() {
     <>
       <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
         <Link href="/" className={styles.logo}>
-          Hali<span>—</span>Hash
+          Hali Hash
         </Link>
         <nav className={styles.nav}>
           <ul>
