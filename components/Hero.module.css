@@ -67,7 +67,14 @@
   letter-spacing: 0.03em;
   line-height: 0.9;
   color: #fff;
+  white-space: nowrap;
   text-shadow: 0 0 80px rgba(123, 47, 190, 0.3), 0 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: clamp(2rem, 11vw, 2.5rem);
+  }
 }
 
 .subtitle {

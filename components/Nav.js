@@ -24,6 +24,7 @@ export default function Nav() {
           <ul>
             <li><Link href="/">Home</Link></li>
             <li><Link href="/catalogue">Catalogue</Link></li>
+            <li><Link href="/gallery">Gallery</Link></li>
             <li><Link href="/contact">Contact</Link></li>
           </ul>
         </nav>
@@ -44,6 +45,7 @@ export default function Nav() {
         </button>
         <Link href="/" onClick={() => setMenuOpen(false)}>Home</Link>
         <Link href="/catalogue" onClick={() => setMenuOpen(false)}>Catalogue</Link>
+        <Link href="/gallery" onClick={() => setMenuOpen(false)}>Gallery</Link>
         <Link href="/contact" onClick={() => setMenuOpen(false)}>Contact</Link>
       </div>
     </>

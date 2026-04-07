@@ -1,11 +1,6 @@
-import ProductCard from '@/components/ProductCard';
 import CatalogueHeader from '@/components/CatalogueHeader';
 import CatalogueSection from '@/components/CatalogueSection';
-
-// Add real products here when ready — each needs { id, tall } at minimum
-const flower = [];
-const concentrates = [];
-const accessories = [];
+import { flower, concentrates, accessories } from '@/lib/products';
 
 export default function Catalogue() {
   return (

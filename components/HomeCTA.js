@@ -14,7 +14,7 @@ export default function HomeCTA() {
         viewport={{ once: true, margin: '-100px' }}
         transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
       >
-        <MagneticButton href="/catalogue" className={styles.cta}>
+        <MagneticButton href="/gallery" className={styles.cta}>
           Explore the Collection
         </MagneticButton>
       </motion.div>

@@ -17,8 +17,9 @@ const productImages = [
   'https://images.unsplash.com/photo-1603909223429-69bb7101f420?w=600&q=80',
 ];
 
-export default function ProductCard({ id, tall, index = 0 }) {
-  const imgSrc = productImages[(parseInt(id) - 1) % productImages.length];
+export default function ProductCard({ id, tall, index = 0, name, category, thc, image }) {
+  const fallbackImg = productImages[(parseInt(id) - 1) % productImages.length];
+  const imgSrc = image || (category === 'Accessory' ? null : fallbackImg);
 
   return (
     <motion.div
@@ -33,21 +34,27 @@ export default function ProductCard({ id, tall, index = 0 }) {
     >
       <Link href={`/product/${id}`} className={`${styles.card} ${tall ? styles.tall : ''}`}>
         <div className={styles.image}>
-          <Image
-            src={imgSrc}
-            alt="Product"
-            fill
-            className={styles.img}
-            unoptimized
-          />
+          {imgSrc ? (
+            <Image
+              src={imgSrc}
+              alt={name || 'Product'}
+              fill
+              className={styles.img}
+              unoptimized
+            />
+          ) : (
+            <div className={styles.noImage}>
+              <span className={styles.noImageLabel}>Photo Coming Soon</span>
+            </div>
+          )}
           <div className={styles.overlay}>
             <span className={styles.viewLabel}>View</span>
           </div>
         </div>
         <div className={styles.info}>
-          <span className={styles.tag}>Category</span>
-          <h3 className={styles.name}>Product Title</h3>
-          <p className={styles.price}>$XX.XX</p>
+          <span className={styles.tag}>{category || 'Flower'}</span>
+          <h3 className={styles.name}>{name || 'Product'}</h3>
+          <p className={styles.price}>{thc || ''}</p>
         </div>
       </Link>
     </motion.div>

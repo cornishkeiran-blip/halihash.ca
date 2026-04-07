@@ -48,7 +48,7 @@ body {
 }
 
 main {
-  min-height: 100vh;
+  min-height: 100svh;
 }
 
 ::selection {
@@ -276,7 +276,7 @@ ul, ol {
 
 @media (max-width: 768px) {
   .catalogue-grid > * {
-    flex: 0 0 80%;
+    flex: 0 0 85vw;
     min-height: 280px;
   }
 
@@ -286,14 +286,33 @@ ul, ol {
   }
 
   .product-detail {
-    padding: 6rem 1.5rem 3rem;
+    padding: 5rem 1.25rem 3rem;
+  }
+
+  .product-desc {
+    max-width: 100%;
   }
 
   .contact {
-    padding: 6rem 1.5rem 3rem;
+    padding: 5rem 1.25rem 3rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
   }
 
   .catalogue {
-    padding: 6rem 1.5rem 3rem;
+    padding: 5rem 1.25rem 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .catalogue-grid > * {
+    flex: 0 0 92vw;
+  }
+
+  .product-info h1 {
+    font-size: 1.75rem;
   }
 }

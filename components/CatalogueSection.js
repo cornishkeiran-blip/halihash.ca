@@ -18,7 +18,7 @@ export default function CatalogueSection({ title, products }) {
       </motion.h2>
       <div className="catalogue-grid">
         {products.map((p, i) => (
-          <ProductCard key={p.id} id={p.id} tall={p.tall} index={i} />
+          <ProductCard key={p.id} id={p.id} tall={p.tall} index={i} name={p.name} category={p.category} thc={p.thc} image={p.image} />
         ))}
       </div>
     </section>

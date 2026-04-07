@@ -13,12 +13,17 @@ export const metadata = {
   description: 'Premium pressed hash rosin — curated for connoisseurs.',
 };
 
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={syne.variable}>
       <body style={{ fontFamily: 'var(--font-syne), sans-serif' }}>
         <Nav />
-        <main>{children}</main>
+        {children}
         <Footer />
       </body>
     </html>

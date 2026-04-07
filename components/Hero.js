@@ -92,7 +92,7 @@ export default function Hero() {
           animate="visible"
           variants={fadeUp}
         >
-          Pressed Hash Rosin
+          Premium Hash Products
         </motion.p>
 
         <motion.div
